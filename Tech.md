@@ -18,7 +18,7 @@
  - Google Activity Recognition API (https://developers.google.com/location-context/activity-recognition)
  - Material Dialogs (https://github.com/afollestad/material-dialogs)
 
-## Detailed
+## Detailed of Key Components
 ### 1. MVP (Model-View-Presenter)
 **MVP pattern** is a design pattern that solves the problem of high coupling between View and Model, which is a problem of MVC patterns that have been frequently used in the past, so that more efficient code can be implemented.
 
