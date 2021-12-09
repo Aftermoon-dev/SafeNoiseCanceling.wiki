@@ -26,6 +26,9 @@ After seeing this increase in risk, our team decided to devise a system that lis
  * Control the notification frequency according to different situations by changing the recognition rate according to the user's current behavior
  * Microphone calibration to support various devices.
 
+## Technical Note
+https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Technical-Note
+
 ## References
  * https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1217
  * https://biz.heraldcorp.com/view.php?ud=20200107000158
