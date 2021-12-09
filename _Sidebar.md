@@ -1,4 +1,4 @@
-This project is an Undergraduate Graduation Project of the [`School of Computing of Gachon University`](https://sw.gachon.ac.kr/) in South Korea.
+This project is an Undergraduate Graduation Project of the [`School of Computing, Gachon University`](https://sw.gachon.ac.kr/) in South Korea.
 
 Advisor : [**Jaehyuk Choi**](https://sites.google.com/gachon.ac.kr/inclab/team#h.si9zegtfi8r5)
 
