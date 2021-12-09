@@ -25,7 +25,7 @@
 ### 2. Tensorflow Lite
 [**TensorFlow Lite**](https://www.tensorflow.org/lite) is a framework developed by Google that allows TensorFlow to be used on mobile or IoT devices.
 
-In general, it can be used in devices such as Android, iOS, Raspberry Pi, or microcontroller, which are lower specifications than PCs that spin machine learning, and can be used in various fields such as object detection, audio classification, and pose estimation.
+In general, it can be used in devices such as Android, iOS, Raspberry Pi, or microcontroller, which are lower specifications than PCs that run machine learning, and can be used in various fields such as object detection, audio classification, and pose estimation.
 
 This project used this framework to classify audio with Android applications.
 
