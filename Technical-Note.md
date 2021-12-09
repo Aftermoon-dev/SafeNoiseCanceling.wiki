@@ -50,4 +50,11 @@ In our project, it was used to check the user's behavior changes detected in the
 
 ### 6. Google Activity Recognition API
 [**Google Activity Recognition API**](https://developers.google.com/location-context/activity-recognition) is It is an API that informs the app when a user detects what behavior he or she does while using the device, and our app uses it to determine the threshold of the classification score according to what behavior he or she does.
+
+## Function
+### 1. Detecting the Surrounding Sound
+
+### 2. Control of Sensitivity according to Activity
+
+### 3. Microphone Calibration for Individual Devices
  
