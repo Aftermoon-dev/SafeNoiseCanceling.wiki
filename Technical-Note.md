@@ -1,4 +1,4 @@
-# Tech
+# Technical Note
 
 ## Application Info
  - Minimum SDK Level 23
