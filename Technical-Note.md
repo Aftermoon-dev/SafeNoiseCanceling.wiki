@@ -27,7 +27,7 @@
 
 In general, it can be used in devices such as Android, iOS, Raspberry Pi, or microcontroller, which are lower specifications than PCs that spin machine learning, and can be used in various fields such as object detection, audio classification, and pose estimation.
 
-This project used this framework to classify audio only with Android applications.
+This project used this framework to classify audio with Android applications.
 
 During the development process, [TF Lite Task Library](https://www.tensorflow.org/lite/inference_with_metadata/task_library/) was used so that even developers who have knowledge of Android application development but are not familiar with machine learning can easily apply machine learning.
 
