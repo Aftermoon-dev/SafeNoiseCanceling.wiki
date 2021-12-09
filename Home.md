@@ -4,7 +4,7 @@
 
 Currently, it is only available on Android platforms.
 
-In addition, the project is of a research and does not guarantee stability in actual use. Therefore, all risks arising from actual use are the responsibility of the user.
+**This project is of a research and does not guarantee stability in actual use. Therefore, all risks arising from actual use are the responsibility of the user.**
 
 ## Motivation
 
