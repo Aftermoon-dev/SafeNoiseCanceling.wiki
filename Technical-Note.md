@@ -52,9 +52,79 @@ In our project, it was used to check the user's Activity changes detected in the
 [**Google Activity Recognition API**](https://developers.google.com/location-context/activity-recognition) is It is an API that informs the app when a user detects what Activity while using the device, and our app uses it to determine the threshold of the classification score according to what activity
 
 ## Function
-### 1. Detecting the Surrounding Sound
+### 1. Detecting the Surrounding Dangerous Sound
+As the most essential function in our system, we run classification of sounds through [TensorFlow Lite](https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Technical-Note#2-tensorflow-lite) and [YAMNet](https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Technical-Note#3-yamnetclassification).
+
+Among the [521 sounds classifiable on YAMNet](https://github.com/tensorflow/models/blob/master/research/audioset/yamnet/yamnet_class_map.csv), the following are considered dangerous sounds in our team.
+1. Shout
+2. Yell
+3. Screaming
+4. Bicycle Bell
+5. Vehicle
+6. Motor Vehicle (Road)
+7. Car
+8. Vehicle horn, car horn, honking
+9. Toot
+10. Car Alarm
+11. Skidding
+12. Tire squeal
+13. Car Passing By
+14. Race Car, Auto Racing
+15. Truck
+16. Air Break
+17. Air Horn, Truck Horn
+18. Bus
+19. Emergency Vehicle
+20. Police Car (Siren)
+21. Ambulance (Siren)
+22. Fire Engine, Fire Truck (Siren)
+23. Motorcycle
+24. Traffic Noise, Roadway Noise
+25. Bicycle
+26. Engine
+27. Light Engine (High Frequency)
+28. Medium Engine (Mid Frequency)
+29. Heavy Engine (Low Frequency)
+30. Engine Starting
+31. Accelerating, revving, vroom
+32. Siren
+33. Smoke Detector, Smoke Alarm
+34. Fire Alarm
+35. Drill
+
+Our team set a goal of giving an alarm to the user when the sound is detected and proceeded with the development.
+
+At this time, filtering was applied through two functions to be described below, rather than unconditionally sounding a notification.
+
+If the notification rings even after passing through this filtering, the playing media (music, video, etc.) is forcibly paused, and a notification is sent to the user with a strong siren sound.
 
 ### 2. Control of Sensitivity according to Activity
 
+It is a function that allows the user to determine the minimum score when recognizing sound according to the activities currently being performed.
+
+[Google Activity Recognition API](https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Technical-Note#6-google-activity-recognition-api) supports detection of [8 activities](https://developers.google.com/android/reference/com/google/android/gms/location/DetectedActivity), where we have set up to detect the following activities. 
+
+1. IN_VEHICLE
+2. ON_BICYCLE
+3. ON_FOOT
+4. RUNNING
+5. STILL
+6. WALKING
+
+When riding a bicycle or running a microphone that is more difficult to look around, it has a relatively low threshold, and when boarding a vehicle or subway, the notification does not need to go off, so it has a very high threshold that is virtually difficult to pass.
+
 ### 3. Microphone Calibration for Individual Devices
+
+Since our app is available on a variety of Devices, we needed to solve the problem that the amplitude of the microphone may vary for each device's performance.
+
+Therefore, it was implemented to collect and average several maximum amplitudes while recording for 30 seconds in a quiet general environment (home, office, etc.) when running the app, and to recognize sound only when it is more than the number from the formula below.
+
+```
+(Average) + (Average * User Threshold)
+```
+
+We are using the amplitude obtained through the work by converting it into a decibel for sounds that are relatively easy for users to see.
+
+### 4. 
+
  
