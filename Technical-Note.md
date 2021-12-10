@@ -46,7 +46,7 @@ Our project was used to provide a function that allows users to check how sounds
 ### 5. ReactiveX
 [**ReactiveX**](https://reactivex.io/) is an asynchronous event-based programming library that helps implement Reactive Programming more easily.
 
-In our project, it was used to check the user's Activity changes detected in the service operating in the background in Activity.
+In our project, it was used to check the user's Activity changes detected and Current Decibel in the service operating in the background in Activity.
 
 ### 6. Google Activity Recognition API
 [**Google Activity Recognition API**](https://developers.google.com/location-context/activity-recognition) is It is an API that informs the app when a user detects what Activity while using the device, and our app uses it to determine the threshold of the classification score according to what activity
