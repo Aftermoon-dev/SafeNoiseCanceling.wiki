@@ -22,7 +22,7 @@
 ### 1. MVP (Model-View-Presenter)
 **MVP pattern** is a design pattern that solves the problem of high coupling between View and Model, which is a problem of MVC patterns that have been frequently used in the past, so that more efficient code can be implemented.
 
-### 2. Tensorflow Lite
+### 2. TensorFlow Lite
 [**TensorFlow Lite**](https://www.tensorflow.org/lite) is a framework developed by Google that allows TensorFlow to be used on mobile or IoT devices.
 
 In general, it can be used in devices such as Android, iOS, Raspberry Pi, or microcontroller, which are lower specifications than PCs that run machine learning, and can be used in various fields such as object detection, audio classification, and pose estimation.
@@ -97,6 +97,8 @@ Our team set a goal of giving an alarm to the user when the sound is detected an
 At this time, filtering was applied through two functions to be described below, rather than unconditionally sounding a notification.
 
 If the notification rings even after passing through this filtering, the playing media (music, video, etc.) is forcibly paused, and a notification is sent to the user with a strong siren sound.
+
+In addition, the recognized sound is stored through the [Room Database](https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Technical-Note#4-room) so that the user can check what sound is recognized.
 
 ### 2. Control of Sensitivity according to Activity
 
