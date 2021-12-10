@@ -113,6 +113,8 @@ It is a function that allows the user to determine the minimum score when recogn
 
 When riding a bicycle or running a microphone that is more difficult to look around, it has a relatively low threshold, and when boarding a vehicle or subway, the notification does not need to go off, so it has a very high threshold that is virtually difficult to pass.
 
+In addition, the current activity obtained at this time allowed users to check directly with pictures and text on the main screen of our app.
+
 ### 3. Microphone Calibration for Individual Devices
 
 Since our app is available on a variety of Devices, we needed to solve the problem that the amplitude of the microphone may vary for each device's performance.
@@ -125,6 +127,5 @@ Therefore, it was implemented to collect and average several maximum amplitudes 
 
 We are using the amplitude obtained through the work by converting it into a decibel for sounds that are relatively easy for users to see.
 
-### 4. 
-
+Decibels collected at the time of service execution allow users to check directly on the main screen along with text that allows users to indirectly know the level of the decibels.
  
