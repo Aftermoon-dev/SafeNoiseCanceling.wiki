@@ -130,4 +130,7 @@ Therefore, it was implemented to collect and average several maximum amplitudes 
 We are using the amplitude obtained through the work by converting it into a decibel for sounds that are relatively easy for users to see.
 
 Decibels collected at the time of service execution allow users to check directly on the main screen along with text that allows users to indirectly know the level of the decibels.
+
+We referred to the [This Repository](https://github.com/wgcv/Sound-decibel-Meter) to convert Amplitude to Decibel.
+
  
