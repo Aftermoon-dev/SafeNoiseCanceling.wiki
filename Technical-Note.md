@@ -3,10 +3,16 @@
 ## Application Info
  - Minimum SDK Level 23
  - Kotlin Based
+   * Android KTX (https://developer.android.com/kotlin/ktx)
  - Architecture
    * MVP (Model-View-Presenter) Pattern
+ - Material Design (https://material.io/develop/android)
  - JetPack
+   * ConstrantLayout (https://developer.android.com/jetpack/androidx/releases/constraintlayout)
+   * Preference (https://developer.android.com/jetpack/androidx/releases/preference)
+   * Navigation (https://developer.android.com/jetpack/androidx/releases/navigation)
    * Room (https://developer.android.com/jetpack/androidx/releases/room)
+   * SwipeRefreshLayout (https://developer.android.com/jetpack/androidx/releases/swiperefreshlayout)
  - TensorFlow Lite 
    * TF Lite Support Task Library (Audio Task) (https://github.com/tensorflow/tflite-support)
    * YAMNet (https://tfhub.dev/google/lite-model/yamnet/classification/tflite/1)
