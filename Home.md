@@ -23,8 +23,10 @@ After seeing this increase in risk, our team decided to devise a system that lis
  
 ## Function
  * Listen to the surrounding sound on the smartphone and analyze the sound through the TensorFlow Lite (YAMNet).
- * Control the notification frequency according to different situations by changing the recognition rate according to the user's current behavior
+ * Control the notification frequency according to different situations by changing the recognition rate according to User's Current Activity.
  * Microphone calibration to support various devices.
+ * Show User Activity that the smartphone currently recognizes.
+ * Show Decibels (dB) around User.
 
 ## Demo
  * https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Demo
