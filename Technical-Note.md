@@ -23,6 +23,7 @@
  - TedPermission (https://github.com/ParkSangGwon/TedPermission)
  - Google Activity Recognition API (https://developers.google.com/location-context/activity-recognition)
  - Material Dialogs (https://github.com/afollestad/material-dialogs)
+ - Android Wear (https://developer.android.com/training/wearables)
 
 ## Detailed of Key Components
 ### 1. MVP (Model-View-Presenter)
@@ -44,17 +45,22 @@ Existing YAMNet returns three outputs: prediction score, embedding, and Log-Mel 
 
 Unlike the original model, the model returns only prediction scores, but it is not a big problem because our application requires only prediction scores.
 
-### 4. Room
+### 4. TensorFlow Lite Model Maker
+[**TensorFlow Lite Model Maker**](https://www.tensorflow.org/lite/guide/model_maker) makes TF Lite Model easy to implement using the data set user have.
+
+We obtained data on the voice of subway guidance from the Seoul Metro website and constructed a model that can recognize subway guidance using it.
+
+### 5. Room
 [**Room**](https://developer.android.com/jetpack/androidx/releases/room) is a [Android Jetpack](https://developer.android.com/jetpack) Component that solves problems while fully utilizing SQLite by providing an abstraction layer to SQLite, which was frequently used on Android.
 
 Our project was used to provide a function that allows users to check how sounds recorded while using the system were classified.
 
-### 5. ReactiveX
+### 6. ReactiveX
 [**ReactiveX**](https://reactivex.io/) is an asynchronous event-based programming library that helps implement Reactive Programming more easily.
 
 In our project, it was used to check the user's Activity changes detected and Current Decibel in the service operating in the background in Activity.
 
-### 6. Google Activity Recognition API
+### 7. Google Activity Recognition API
 [**Google Activity Recognition API**](https://developers.google.com/location-context/activity-recognition) is It is an API that informs the app when a user detects what Activity while using the device, and our app uses it to determine the threshold of the classification score according to what activity
 
 ## Function
@@ -139,4 +145,15 @@ Decibels collected at the time of service execution allow users to check directl
 
 We referred to the [This Repository](https://github.com/wgcv/Sound-decibel-Meter) to convert Amplitude to Decibel.
 
+### 4. Subway Sound Classification Model
+
+We implemented the function by Additionally Learning the Voice Guidance Sound File From Seoul Metro Website on YAMNet using TFLite Model Maker.
+
+The use of the result value of the model was limited to the case where the last action was in the vehicle.
+
+### 5. Control with Wearable Device
+
+We implemented the data of the existing Android app and wearable app to exchange data using the Data Client of Android Wear (https://developer.android.com/training/wearables/data-layer).
+
+When Wear Device transmits Information on whether it is activated to App, App detects it and pauses or resumes automatic recognition.
  
