@@ -28,6 +28,7 @@ After seeing this increase in risk, our team decided to devise a system that lis
  * Show User Activity that the smartphone currently recognizes.
  * Show Decibels (dB) around User.
  * Detect Subway Announce (Transfer, Arrival, Next Stop...)
+ * Control Classifier with Android Wear
 
 ## Demo
  * https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Demo
