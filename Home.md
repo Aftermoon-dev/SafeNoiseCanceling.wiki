@@ -27,6 +27,7 @@ After seeing this increase in risk, our team decided to devise a system that lis
  * Microphone calibration to support various devices.
  * Show User Activity that the smartphone currently recognizes.
  * Show Decibels (dB) around User.
+ * Detect Subway Announce (Transfer, Arrival, Next Stop...)
 
 ## Demo
  * https://github.com/Aftermoon-dev/SafeNoiseCanceling/wiki/Demo
