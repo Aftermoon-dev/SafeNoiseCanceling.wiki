@@ -41,3 +41,6 @@ After seeing this increase in risk, our team decided to devise a system that lis
  * https://biz.heraldcorp.com/view.php?ud=20200107000158
  * https://www.koroad.or.kr/cmm/fms/formFileDown.do?file_name=Fid2503
  * https://www.joongang.co.kr/article/24081255
+
+## Presentation
+ * https://drive.google.com/file/d/1vkj4fUwNeKHDS1EJnpd4SFdoAYShecEL/view?usp=sharing
